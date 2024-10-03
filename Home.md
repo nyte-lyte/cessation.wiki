@@ -7,17 +7,17 @@ Cessation is a generative art project that combines the intersection of privacy,
            
           By exploring the following ideas the project aims to inquire about the tension between privacy and permanence.
 
-                        * What does it mean to expose health data on-chain?
-                          The implications of making deeply personal data permanent and public on a decentralized ledger.
+           * What does it mean to expose health data on-chain?
+             The implications of making deeply personal data permanent and public on a decentralized ledger.
 
-                        * What is digital vulnerability?
-                          The risks and ethical considerations of placing private data into an immutable, transparent system.
+           * What is digital vulnerability?
+             The risks and ethical considerations of placing private data into an immutable, transparent system.
 
-                        * On-chain permanence vs human mortality
-                          How does the enduring nature of blockchain technology contrast with the fragile and finite nature of life?
+           * On-chain permanence vs human mortality
+             How does the enduring nature of blockchain technology contrast with the fragile and finite nature of life?
 
-                        * Is blockchain a means of achieving immortality?
-                          Can digital assets live forever, and what does that mean for the concept of human legacy and digital existence? 
+           * Is blockchain a means of achieving immortality?
+             Can digital assets live forever, and what does that mean for the concept of human legacy and digital existence? 
 
 ***
 
