@@ -34,7 +34,7 @@ The core of **Cessation** lies in using personal health data to generate unique 
 
 * **Color Schemes:** The health index from a specific time determines the hue, saturation, and brightness of the visual representation.
 
-* **Flow and Movement:** Data like heart rate or blood pressure influences the direction, speed, and fluidity of movement in the visual design.
+* **Flow and Movement:** Data like vent rate or qrsInterval influences the direction, speed, and fluidity of movement in the visual design.
 
 * **Decay and Evolution:** Over time, ordinals can visually evolve based on new health data or predefined rules for decay, reflecting the progression of human health.
 
