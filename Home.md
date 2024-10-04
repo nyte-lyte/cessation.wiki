@@ -37,4 +37,15 @@ The initial ordinals will be distributed through an auction format, offering col
 
 The auction will begin at zero, inspired by the free and fair movement and grounded in the belief that everyone should have access to art, regardless of financial standing.
 
+Ongoing Growth
+
+The project will evolve as four new ordinals are added to the collection each year, based on updated health metrics. These new ordinals will introduce fresh data-driven visuals, reflecting ongoing changes in health metrics and contributing to the collection’s continuous evolution. Over time, each ordinal will undergo a process of decay, with the visuals gradually deteriorating until the collector is left with only the satoshi, symbolizing the inevitable passage of time and the impermanence of life.
+
+Recursive Impact
+
+Every new ordinal will not only stand alone but will also affect the broader collection through the parent-child relationships established within the project. This recursive evolution ensures that with each addition, the visual and structural dynamics of the collection shift, reflecting the changing nature of health data over time.
+
+
+
+
 
