@@ -56,7 +56,7 @@ In **Cessation**, rather than using smart contracts, the project will leverage p
 
 * **Parent-Child Structure:** Each ordinal is part of a larger, interconnected system where new ordinals (children) are inscribed in relation to earlier ordinals (parents). This allows for the recursive evolution of the entire collection, with each new ordinal affecting the visual or structural properties of its parent and, by extension, the broader collection.
 
-* **Recursion in Visual Representation:** The recursive relationships between ordinals allow for ongoing, evolving visual representations. For example, each new ordinal might introduce a subtle change in color, form, or texture that cascades through its parent and influences other connected ordinals, reflecting the interplay of time and data.
+* **Recursion in Visual Representation:** The recursive relationships between ordinals allow for ongoing, evolving visual representations. For example, each new ordinal might introduce a subtle change in color, form, or size that cascades through its parent and influences other connected ordinals, reflecting the interplay of time and data.
 
 By utilizing parent-child relationships and recursion, **Cessation** emphasizes the interconnectedness of the collection, where each piece not only stands alone but also contributes to the ongoing transformation of the whole.
 
