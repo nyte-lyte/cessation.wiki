@@ -14,7 +14,7 @@ II. Use of Rare Satoshis
 
 Omega Black Uncommon Satoshis
 
-Each ordinal in the **Cessation** collection is inscribed on extremely rare satoshis known as **Omega Black Uncommon Satoshis**, combining two distinct layers of rarity:
+Each ordinal in the **Cessation** collection is inscribed on rare satoshis known as **Omega Black Uncommon Satoshis**, combining two distinct layers of rarity:
 
 * **Black Uncommon Sats:** These are the last satoshi created in the coinbase transaction of each Bitcoin block, symbolizing the closure of that block’s transaction set.
 
