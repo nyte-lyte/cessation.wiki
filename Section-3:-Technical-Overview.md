@@ -39,6 +39,8 @@ The core of **Cessation** lies in using personal health data to generate unique 
 * **Decay and Evolution:** Over time, ordinals can visually evolve based on new health data or predefined rules for decay, reflecting the progression of human health.
 
 ***
+![ecg_motion_mapping_colored 2](https://github.com/user-attachments/assets/06a707f2-d24b-472a-b478-c6fa186caf76)
+
 
 IV. On-Chain Storage and Parent-Child Relationships
 
