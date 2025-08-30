@@ -31,7 +31,7 @@ The Collection
 
 Initial Release
 
-The collection will begin with 23 initial ordinals, each inscribed with health metrics derived from the health index created from personal data tied to a particular instance in time. These first ordinals represent the foundation of the project, reflecting the initial health data and setting the stage for the collection’s evolution.
+The collection will begin with 29 initial ordinals, each inscribed with health metrics derived from the health index created from personal data tied to a particular instance in time. These first ordinals represent the foundation of the project, reflecting the initial health data and setting the stage for the collection’s evolution.
 
 The initial ordinals will be distributed through an auction format, offering collectors the chance to own a unique piece of this evolving collection. Each auctioned ordinal carries not only the rarity of being among the first in the series but also the distinct narrative of the health data inscribed within it.
 
